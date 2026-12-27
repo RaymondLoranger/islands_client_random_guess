@@ -4,7 +4,7 @@ Returns a random guess in the _Game of Islands_.
 
 ## Usage
 
-`Islands.Client.RandomGuess.new/1` picks a random unguessed coordinate by excluding previous hits and misses:
+`Islands.Client.RandomGuess.new/1` returns random unguessed coordinates by excluding previous hits and misses:
 
 ```elixir
 alias Islands.Client.RandomGuess

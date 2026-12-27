@@ -20,7 +20,7 @@ defmodule Islands.Client.RandomGuess do
   @dialyzer {:no_opaque, new: 1}
 
   @doc """
-  Returns an unguessed random coordinate from `client_state_or_tally`.
+  Returns random unguessed coordinates from `client_state_or_tally`.
 
   Accepts either an `%Islands.Client.State{}` or an `%Islands.Tally{}` struct.
   """
