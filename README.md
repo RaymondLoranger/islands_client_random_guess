@@ -10,7 +10,7 @@ by adding `islands_client_random_guess` to your list of dependencies in `mix.exs
 ```elixir
 def deps do
   [
-    {:islands_client_random_guess, "~> 0.1.0"}
+    {:islands_client_random_guess, "~> 0.1.39"}
   ]
 end
 ```

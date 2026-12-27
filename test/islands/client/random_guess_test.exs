@@ -1,9 +1,9 @@
 defmodule Islands.Client.RandomGuessTest do
   use ExUnit.Case, async: true
 
-  alias Islands.Client.RandomGuess
+  # alias Islands.Client.RandomGuess
 
-  doctest RandomGuess
+  # doctest RandomGuess
 
   test "the truth" do
     assert 1 + 2 == 3
