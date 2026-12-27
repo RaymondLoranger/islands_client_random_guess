@@ -9,10 +9,10 @@ Returns a random guess in the _Game of Islands_.
 ```elixir
 alias Islands.Client.RandomGuess
 
-# From an %Islands.Client.State{} struct (returns row/column format)
+# From an %Islands.Client.State{} struct (returns row/column format).
 guess = RandomGuess.new(state)
 
-# From an %Islands.Tally{} struct (returns square notation)
+# From an %Islands.Tally{} struct (returns square notation).
 square = RandomGuess.new(tally)
 ```
 
