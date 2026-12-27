@@ -2,10 +2,23 @@
 
 Returns a random guess in the _Game of Islands_.
 
+## Usage
+
+`Islands.Client.RandomGuess.new/1` picks a random unguessed coordinate by excluding previous hits and misses:
+
+```elixir
+alias Islands.Client.RandomGuess
+
+# From an %Islands.Client.State{} struct (returns row/column format)
+guess = RandomGuess.new(state)
+
+# From an %Islands.Tally{} struct (returns square notation)
+square = RandomGuess.new(tally)
+```
+
 ## Installation
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `islands_client_random_guess` to your list of dependencies in `mix.exs`:
+Add `islands_client_random_guess` to your list of dependencies in `mix.exs`:
 
 ```elixir
 def deps do
@@ -13,9 +26,3 @@ def deps do
     {:islands_client_random_guess, "~> 0.1.39"}
   ]
 end
-```
-
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at [https://hexdocs.pm/islands_client_random_guess](https://hexdocs.pm/islands_client_random_guess).
-
