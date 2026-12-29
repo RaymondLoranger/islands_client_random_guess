@@ -4,7 +4,7 @@ defmodule Islands.Client.RandomGuess.MixProject do
   def project do
     [
       app: :islands_client_random_guess,
-      version: "0.1.44",
+      version: "0.1.45",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
       name: "Islands Client Random Guess",
